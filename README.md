@@ -38,7 +38,7 @@ Run the commands from the repository root. Results are written to `output/`.
 | `tier` | `A` mandatory core, `B` conditional tier, `DEN` missed-mission denominator |
 | `metric` | Name of the indicator as printed in Table 1 |
 | `operator` | `Rega`, `OAMTC`, `ADAC`, `DRF` or `Norway` |
-| `value` | Value as printed in Table 1. A tilde marks an approximation, `n.d.` marks no data |
+| `value` | Value as printed in Table 1. A tilde marks an approximation, `n.d.` marks not disclosed |
 | `state` | `reported`, `derived`, `harmonised` or `missing` |
 | `source` | Public document the value was read from, or the note that it is computed or not publicly reported |
 | `location` | Page of the source, or the calculation behind a derived value |
@@ -60,7 +60,7 @@ The figures in `output/` were generated with the library versions pinned in `req
 With those versions the TIFF files reproduce bit for bit.
 
     sha256, first 16 characters
-    e0b3cb6809b99745  output/figure1_fillability_matrix.tif
+    fccee1835501eecb  output/figure1_fillability_matrix.tif
     d61b16891b6f1076  output/figure2_states_by_tier.tif
 
 Other Matplotlib versions draw the same figures from the same data, with a crop that may

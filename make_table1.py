@@ -43,7 +43,8 @@ METRICS = [
 # definitional rule given in the table notes is applied.
 DAGGER = {"Annual missions (operator-reported total)", "24/7 bases",
           "% of bases 24/7", "Primary missions", "Secondary missions",
-          "Night missions %", "Stations with winch", "IFR stations",
+          "Secondary mission share %", "Night missions %",
+          "Stations with winch", "IFR stations",
           "Annual flight hours"}
 
 # Inputs of the derived cells that are not cells of the table themselves.
